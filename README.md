@@ -1,6 +1,13 @@
 # 💫 About Me:
-I am currently Studying in ABES Engineering college. <br>I am an AWS certified cloud practitioner.<br>I am currently working on a CI/CD project on AWS.<br>I have good knowledge about cloud.<br>
+👋 Hi, I’m Hemant Raghav, a B.Tech IT student at ABES Engineering College (AKTU) and an AWS Certified Cloud Practitioner.<br>
 
+☁️ I work with AWS cloud infrastructure, focusing on EC2, VPC, IAM, RDS, and CloudWatch.<br>
+
+🚀 Currently building a CI/CD pipeline on AWS, exploring automation, monitoring, and cost-aware cloud deployments.<br>
+
+🛠️ Hands-on experience with AWS, Git/GitHub, Linux basics, MySQL, and cloud-native application deployment.<br>
+
+🎯 Actively learning DevOps practices and seeking opportunities to grow as a Cloud / DevOps Engineer.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Hemant Raghav) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hr246740@gmail.com) 
